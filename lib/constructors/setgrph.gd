@@ -185,7 +185,7 @@ DeclareGlobalFunction( "DoubledOddGraph" );
 ##  <P/>
 ##  The graph <M>T(n)</M> is strongly regular with parameters <M>({n \choose 2},2(n-2),n-2,4)</M>.
 ##  For <M>n\not= 8</M>, <M>T(n)</M> is the unique strongly regular graph with its
-##  parameters. There are four pairwise non-isomomorphic strongly regular graphs that have the same
+##  parameters. There are four pairwise non-isomorphic strongly regular graphs that have the same
 ##  parameters as <M>T(8)</M>, which are the triangular graph <M>T(8)</M> and the
 ##  <E>Chang graphs</E> (see <Cite Key="C_1958"/> and <Cite Key="C_1959"/>). 
 ##    <Example>

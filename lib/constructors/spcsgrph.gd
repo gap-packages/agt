@@ -186,7 +186,7 @@ DeclareGlobalFunction( "TwistedGrassmannGraph" );
 ##  the affine polar graph <M>O(<A>e</A>,<A>d</A>,<A>q</A>)</M>. If <A>e</A> is
 ##  not given, the function works as if <A>e</A> is <C>0</C>.
 ##  <P/>
-##  Let <M>q</M> be a prime power and <M>d</M> and positive integer. Let
+##  Let <M>q</M> be a prime power and <M>d</M> a positive integer. Let
 ##  <M>Q</M> be a nondegenerate quadratic form acting on <M>GF(q)^d</M>, and
 ##  <M>e</M> be the type of <M>Q</M>. Note that this means <M>d</M> is odd if
 ##  and only if <M>e=0</M>. Further, let <M>B</M> be the bilinear form 
@@ -264,7 +264,7 @@ DeclareGlobalFunction( "PolarGraphO" );
 ##  <C>[-1,1]</C>, this function returns the polar graph 
 ##  <M>NO^{<A>e</A>}(<A>d</A>, <A>q</A>)</M>.
 ##  <P/>
-##  Let <M>q</M> be a prime power and <M>d</M> and positive integer. Let
+##  Let <M>q</M> be a prime power and <M>d</M> a positive integer. Let
 ##  <M>Q</M> be a nondegenerate quadratic form acting on <M>GF(q)^d</M>, and
 ##  <M>e</M> be the type of <M>Q</M>, <M>e \in \{1, -1\}</M>. Note that this 
 ##  means <M>d</M> is odd if
@@ -721,7 +721,7 @@ DeclareGlobalFunction( "DualPolarGraph2A" );
 ##  <Returns>A graph.</Returns>
 ##
 ##  <Description>
-##  Given a prime power <A>q</A>, this function returns the Doro graoh 
+##  Given a prime power <A>q</A>, this function returns the Doro graph 
 ##  <M>Doro(<A>q</A>)</M>. 
 ##  <P/>
 ##  The optional argument <A>fil</A>, if used, should only take the value 

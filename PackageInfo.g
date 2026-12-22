@@ -70,7 +70,7 @@ SetPackageInfo( rec(
   AbstractHTML   :=  
     "The <span class=\"pkgname\">AGT</span> package provides functionality to \
      inspect combinatorial and algebraic properties of graphs in GRAPE format. \
-     It also provides a library  strongly regular graphs on at most 40 vertices,\
+     It also provides a library  of strongly regular graphs on at most 40 vertices,\
      and several graph constructions",
 
   PackageDoc := rec(

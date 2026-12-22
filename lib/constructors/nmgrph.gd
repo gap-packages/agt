@@ -380,7 +380,7 @@ DeclareGlobalFunction( "HigmanSimsGraph" );
 ##  and <M>H = \langle (1,2,3,4,5,6), (1,4) \rangle</M> be a subgroup of 
 ##  <M>G</M>. The vertex-set of the Klin graph is the set of right cosets of 
 ##  <M>H</M> in <M>G</M>. Distinct vertices <M>Ha,Hb</M> 
-##  are adjacent if and if <M>ab^{{-1}}</M> is in 
+##  are adjacent if and only if <M>ab^{{-1}}</M> is in 
 ##  <Display Mode="M"> \{(3,4,5,6,7), (2,4,6,3,5,7), (3,5,6,7), (2,4,5,6,7,3),
 ##              (2,3,5,6,7), (2,4,5,6), (2,3,5,6)\}.</Display>
 ##  This graph is strongly regular with parameters <M>(210,99,48,45)</M>.
@@ -428,7 +428,7 @@ DeclareGlobalFunction( "KlinGraph" );
 ##    <Item><M>U,W \in C</M> and <M>|U \cap W|\in \{0,3\}</M>.
 ##    </Item>
 ##  </List> 
-##  This graph is the unique strongly regular with parameters <M>(275,112,30,56)</M>.
+##  This graph is the unique strongly regular graph with parameters <M>(275,112,30,56)</M>.
 ##  <P/>
 ##  For more information on this graph, see 
 ##  <Cite Key="BV_2022" Where="Section 10.61"/>.

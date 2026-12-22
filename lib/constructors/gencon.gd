@@ -107,7 +107,7 @@ DeclareGlobalFunction( "ProductGraph" );
 ##
 ##  <Description>
 ##  This is a general function to construct a graph with vertices consisting
-##  of the <A>n</A>-tuples of vertices from of a graph.
+##  of the <A>n</A>-tuples of vertices from a graph.
 ##  <P/>
 ##  The input <A>gamma</A> should be a graph, and <A>func</A> should be a 
 ##  boolean function defining a relation on the <A>n</A>-tuples of elements of 
@@ -642,7 +642,7 @@ DeclareGlobalFunction( "HalvedGraph" );
 ##
 ##  <Description>
 ##  Given a distance-regular graph <A>gamma</A> which is an antipodal cover, 
-##  this function returns the anitpodal quotient graph of <A>gamma</A>.
+##  this function returns the antipodal quotient graph of <A>gamma</A>.
 ##  <P/>
 ##  The optional argument <A>fil</A>, if used, should only take the value 
 ##  <C>NoVertexNames</C>. Then this function behaves as described in 

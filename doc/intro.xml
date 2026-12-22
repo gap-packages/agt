@@ -32,7 +32,7 @@ The &AGT; package requires the following &GAP; packages:
 <Item><Package>GRAPE</Package> <Cite Key="GRAPE_2018"/>, version 4.8 or higher;</Item>
 <Item><Package>Digraphs</Package> <Cite Key="DIGRAPHS_2019"/>, version 0.12.2 or higher.</Item>
 </List>
-Each of the above packages are part of the standard &GAP; distribution.
+Each of the above packages is part of the standard &GAP; distribution.
 
 </Section>
 

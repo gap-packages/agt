@@ -20,7 +20,7 @@ The graph constructors in the &AGT; package are designed to use the known
 symmetries of a graph to construct and represent the resulting graphs in a 
 compact manner in &GRAPE; format (also, see 
 <Ref Sect="Vertex naming and automorphisms"/>). It is a good idea to remind 
-yourself on how interrupt (usually Ctrl-C) and terminate (usually Ctrl-Z) a
+yourself of how to interrupt (usually Ctrl-C) and terminate (usually Ctrl-Z) a
 &GAP; session before using these constructors.
 
 

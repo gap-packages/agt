@@ -240,7 +240,7 @@ DeclareGlobalFunction( "CliqueAdjacencyPolynomial" );
 ##  <A>parms</A>, defined in <Cite Key="S_2010"/>.
 ##  <P/>
 ##  Let <M>\Gamma</M> be an edge-regular graph with parameters <M>(v,k,a)</M>,
-##  and let <M>C</M> be its corresponding clique adjacency poylnomial (see 
+##  and let <M>C</M> be its corresponding clique adjacency polynomial (see 
 ##  <Ref Func="CliqueAdjacencyPolynomial"/>). The <E>clique adjacency bound</E>
 ##  of <M>\Gamma</M> is defined as the smallest integer <M>y\geq 2</M> such 
 ##  that there exists an integer <M>m</M> for which <M>C(m,y+1) &lt; 0</M>.
@@ -433,7 +433,7 @@ DeclareGlobalFunction( "RegularAdjacencyPolynomial" );
 ##  in <Cite Key="E_2020"/>.
 ##  <P/>
 ##  Let <M>\Gamma</M> be a strongly regular graph with parameters <M>(v,k,a,b)</M>,
-##  and let <M>R</M> be its corresponding regular adjacency poylnomial (see 
+##  and let <M>R</M> be its corresponding regular adjacency polynomial (see 
 ##  <Ref Func="RegularAdjacencyPolynomial"/>). For fixed <M>d</M>, the <E>regular adjacency upper bound</E>
 ##  of <M>\Gamma</M> is defined as the largest integer <M>d+1\leq y\leq v</M> such 
 ##  that for all integers <M>m</M>, we have <M>R(m,y,d) \geq 0</M> if such a <M>y</M> exists, and 0 otherwise.
@@ -468,7 +468,7 @@ DeclareGlobalFunction( "RegularAdjacencyUpperBound" );
 ##  in <Cite Key="E_2020"/>.
 ##  <P/>
 ##  Let <M>\Gamma</M> be a strongly regular graph with parameters <M>(v,k,a,b)</M>,
-##  and let <M>R</M> be its corresponding regular adjacency poylnomial (see 
+##  and let <M>R</M> be its corresponding regular adjacency polynomial (see 
 ##  <Ref Func="RegularAdjacencyPolynomial"/>). For fixed <M>d</M>, the <E>regular adjacency lower bound</E>
 ##  of <M>\Gamma</M> is defined as the smallest integer <M>d+1\leq y\leq v</M> such 
 ##  that for all integers <M>m</M>, we have <M>R(m,y,d) \geq 0</M> if such a <M>y</M>, and <M>v+1</M> otherwise.
@@ -559,7 +559,7 @@ DeclareGlobalFunction( "RegularSetParameters" );
 ##  otherwise. 
 ##  <P/> 
 ##  The input <A>opt</A> should take a boolean value <K>true</K> or <K>false</K>.
-##  This option effects the output of the function in the following way.
+##  This option affects the output of the function in the following way.
 ##  <List>
 ##    <Mark><K>true</K></Mark>
 ##    <Item> this function will return <K>true</K> if and only if

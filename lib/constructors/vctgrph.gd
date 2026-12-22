@@ -81,8 +81,8 @@ DeclareGlobalFunction( "HammingGraph2" );
 ##  <P/>
 ##  The graph <M>L_{2}(n)</M> is strongly regular with parameters <M>(n^{2},2(n-1),n-2,2)</M>.
 ##  For <M>n\not= 4</M>, <M>L_{2}(n)</M> is the unique strongly regular graph with its
-##  parameters. There are two pairwise non-isomomorphic strongly regular graphs that have the same
-##  parameters as <M>L_{2}(4)</M>, which are the square lattice graph graph <M>L_{2}(4)</M> and the
+##  parameters. There are two pairwise non-isomorphic strongly regular graphs that have the same
+##  parameters as <M>L_{2}(4)</M>, which are the square lattice graph <M>L_{2}(4)</M> and the
 ##  <E>Shrikhande graph</E> (see <Ref Label="ShrikhandeGraph"/>).
 ##   <Example>
 ##      <![CDATA[
@@ -309,7 +309,7 @@ DeclareGlobalFunction( "FoldedCubeGraph" );
 ##  <Returns>A graph.</Returns>
 ##
 ##  <Description>
-##  Given a integer <A>d</A> with <C><A>d</A>&gt;2</C>, this function returns 
+##  Given an integer <A>d</A> with <C><A>d</A>&gt;2</C>, this function returns 
 ##  the folded halved <M>2<A>d</A></M>-cube graph.
 ##  <P/>
 ##  The optional argument <A>fil</A>, if used, should only take the value 
@@ -445,7 +445,7 @@ DeclareGlobalFunction( "PasechnikGraph" );
 ##  returns the additive symplectic cover graph associated with the vector space
 ##  <M>GF(<A>q</A>)^{{2<A>n</A>}}</M>. If <A>h</A> is a non-negative integer,
 ##  this function returns the additive symplectic cover graph defined as above, 
-##  but with respect to a <A>h</A>-dimensional subspace of <M>GF(<A>q</A>)</M>.
+##  but with respect to an <A>h</A>-dimensional subspace of <M>GF(<A>q</A>)</M>.
 ##  <P/>
 ##  The optional argument <A>fil</A>, if used, should only take the value 
 ##  <C>FullAutomorphismGroup</C>. Then this function behaves as 
