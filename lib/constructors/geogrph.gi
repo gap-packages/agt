@@ -307,8 +307,8 @@ q -> GeneralizedQuadrangleP(GeneralizedQuadrangleW(q), 1)
 );
 
 # The incidence graph of a projective plane read from a file as on
-#   http://www.uwyo.edu/moorhouse/pub/planes/       or
-#   http://www.uwyo.edu/moorhouse/pub/genpoly/
+#   https://ericmoorhouse.org/pub/planes/       or
+#   https://ericmoorhouse.org/pub/genpoly/
 # The optional second parameter is a file containing generators of the
 # automorphism group.
 InstallGlobalFunction( IncidenceGraphFromFile,
@@ -340,7 +340,7 @@ function(arg)
 end );
 
 # The collinearity graph of a projective plane read from a file as on
-#   http://www.uwyo.edu/moorhouse/pub/genpoly/
+#   https://ericmoorhouse.org/pub/genpoly/
 # The optional second parameter is a file containing generators of the
 # automorphism group.
 InstallGlobalFunction( CollinearityGraphFromFile,
