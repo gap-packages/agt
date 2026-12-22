@@ -19,7 +19,7 @@
 ##  This filter is used as an optional argument in many graph constructors in 
 ##  the &AGT; package.
 ##  <P/>
-##  Suppose a constructor has optional filter argument for which 
+##  Suppose a constructor has an optional filter argument for which 
 ##  <K>NoVertexNames</K> is a valid option. Such constructors will return a 
 ##  graph with vertices defined by another object or list. If this 
 ##  constructor is not given <K>NoVertexNames</K>, the vertex names in the 
@@ -79,7 +79,7 @@ DeclareFilter("NoVertexNames");
 ##  This filter is used as an optional argument in many graph constructors 
 ##  in the &AGT; package.
 ##  <P/>
-##  Suppose a constructor has optional filter argument for which 
+##  Suppose a constructor has an optional filter argument for which 
 ##  <K>FullAutomorphismGroup</K> is a valid option. Then if this 
 ##  constructor is given <K>FullAutomorphismGroup</K>, the function
 ##  will calculate the full automorphism group and use it to construct the 

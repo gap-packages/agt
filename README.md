@@ -4,7 +4,7 @@
 
 # The AGT package for GAP
 
-The AGT package contains a methods used for the determination of  various 
+The AGT package contains methods used for the determination of  various 
 algebraic and regularity properties of graphs, as well as certain substructures 
 of graphs. The package also contains a library of strongly regular graphs,
 intended to be a useful resource for computational experiments. 

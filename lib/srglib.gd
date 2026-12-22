@@ -391,7 +391,7 @@ DeclareGlobalFunction( "IsAbsoluteBoundSatisfied" );
 ##    </List> 
 ##  </Item> 
 ##  <Mark><C>stored</C></Mark>
-##  <Item>the number of non-isomoprhic 
+##  <Item>the number of non-isomorphic 
 ##        strongly regular graphs with parameters <C>parms</C> that are 
 ##        available in the current package.</Item>
 ##  <Mark><C>num</C></Mark>
@@ -436,7 +436,7 @@ DeclareGlobalVariable("AGT_Brouwer_Parameters","SRG Parameters from Brouwer");
 ##  Given feasible strongly regular graph parameters <A>parms</A>, this 
 ##  function returns <K>true</K> if there is a strongly regular graph with 
 ##  parameters <A>parms</A> stored in this package. If <A>parms</A> is a 
-##  feasible parameter tuple but there is no strongly regular graphs with
+##  feasible parameter tuple but there are no strongly regular graphs with
 ##  parameters <A>parms</A> available, the function returns <K>false</K>.
 ##    <Example>
 ##      <![CDATA[
@@ -494,7 +494,7 @@ DeclareGlobalFunction( "SRGLibraryInfo" );
 ##  <Description>
 ##  Given feasible strongly regular graph parameters <A>parms</A> and positive
 ##  integer <A>n</A>, this function returns the <A>n</A>th strongly regular 
-##  graph with parameters <A>parms</A> available in this package. If there
+##  graph with parameters <A>parms</A> available in this package. If
 ##  there is no <A>n</A>th strongly regular 
 ##  graph with parameters <A>parms</A> available, the function returns
 ##  <K>fail</K>.
@@ -562,7 +562,7 @@ DeclareGlobalFunction( "NrSRGs" );
 ##
 ##  <Description>
 ##  Given feasible strongly regular graph parameters <A>parms</A>, this function
-##  returns one strongly regular graph with parameters <A>parms</A>. If there
+##  returns one strongly regular graph with parameters <A>parms</A>. If
 ##  there is no strongly regular 
 ##  graph with parameters <A>parms</A> available, the function returns
 ##  <K>fail</K>.
@@ -631,7 +631,7 @@ DeclareGlobalFunction( "AllSRGs" );
 ##  <Description>
 ##  Given feasible strongly regular graph parameters <A>parms</A>, this function
 ##  returns an iterator of all pairwise non-isomorphic
-##  strongly regular graph with parameters <A>parms</A> that 
+##  strongly regular graphs with parameters <A>parms</A> that 
 ##  are stored in this package.
 ##    <Example>
 ##      <![CDATA[

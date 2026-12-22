@@ -207,7 +207,7 @@ DeclareGlobalFunction( "PaleyGraph" );
 ##  Let <M>M</M> be an <M>n \times m</M> matrix. The <E>Latin square graph</E>
 ##  associated with <M>M</M> is the graph with vertex-set 
 ##  <M>\{1,..., n\} \times \{1,..., m\}</M>, and distinct vertices 
-##  <M>(i,j),(k,\ell)</M> are adjcacent if and only if either
+##  <M>(i,j),(k,\ell)</M> are adjacent if and only if either
 ##  <List>
 ##    <Item><M>i=k</M>, or </Item>
 ##    <Item><M>j=\ell</M>, or</Item>
